@@ -1,7 +1,7 @@
 ---
 name: agentcapture
 description: "Capture already-running Windows application windows through AgentCapture using WGC or PrintWindow without bringing the target to the foreground. Use for background window screenshots, window discovery by HWND/PID, and diagnosing capture failures."
-license: MIT
+license: LicenseRef-MITNC-1.0
 metadata:
   targets: [codex]
 ---

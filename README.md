@@ -236,4 +236,4 @@ API 依据：[CreateForWindow](https://learn.microsoft.com/en-us/windows/win32/a
 
 ## 许可证
 
-工具源码、调用适配器和 skill 使用 [MIT License](LICENSE)。第三方依赖使用各自的许可证，见 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)。
+工具源码、调用适配器和 skill 使用 [MITNC-1.0](LICENSE)。第三方依赖使用各自的许可证，见 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)。

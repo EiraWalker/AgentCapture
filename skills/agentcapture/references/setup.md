@@ -4,7 +4,7 @@ Requires Windows 10 2004 / Windows 11 x64 and .NET 10 Desktop Runtime. The deplo
 
 The local deployment writes `config.local.json` beside `SKILL.md` with an absolute `executable` path. Inspect that configuration when locating the installed tool. It is machine-specific and stays out of Git.
 
-For another machine, build the MIT-licensed source at [EriaWalker/AgentCapture](https://github.com/EriaWalker/AgentCapture) with .NET 10 SDK using `build.ps1`; the EXE is emitted under `bin/win-x64`. Then set `AGENTCAPTURE_EXE`, put the executable on PATH, or copy `config.example.json` to `config.local.json` and set the path.
+For another machine, build the MITNC-1.0-licensed source at [EriaWalker/AgentCapture](https://github.com/EriaWalker/AgentCapture) with .NET 10 SDK using `build.ps1`; the EXE is emitted under `bin/win-x64`. Then set `AGENTCAPTURE_EXE`, put the executable on PATH, or copy `config.example.json` to `config.local.json` and set the path.
 
 An explicit override is also supported:
 
